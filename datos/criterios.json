@@ -1,0 +1,92 @@
+{
+    "elementos": {
+        "instruccion": {
+            "peso": 25,
+            "palabras_clave": [
+                "explica", "describe", "define", "detalla",
+                "crea", "genera", "escribe", "desarrolla", "implementa",
+                "analiza", "compara", "clasifica", "identifica", "evalúa",
+                "corrige", "revisa", "depura", "soluciona",
+                "optimiza", "mejora", "refactoriza",
+                "convierte", "transforma", "traduce", "resume"
+            ],
+            "sugerencia": "Incluye un verbo de acción que defina claramente la tarea."
+        },
+        "contexto": {
+            "peso": 20,
+            "palabras_clave": [
+                "actúa como", "eres", "asume el rol", "desempeña el papel", "como mentor",
+                "para principiantes", "para estudiantes", "para un estudiante", "para programadores", "dirigido a",
+                "nivel básico", "nivel intermedio", "nivel avanzado", "sin experiencia",
+                "con el objetivo de", "con la finalidad de", "con el propósito de",
+                "estoy aprendiendo", "estoy desarrollando", "estoy trabajando en", "en el contexto de"
+            ],
+            "sugerencia": "Agrega un rol, público objetivo, propósito o situación."
+        },
+        "datos_entrada": {
+            "peso": 20,
+            "palabras_clave": [
+                "texto:", "código:", "datos:", "entrada:", "función:",
+                "lista:", "error:", "mensaje de error:", "fragmento:", "caso de prueba:"
+            ],
+            "delimitadores": ["```", "\"", "'''"],
+            "sugerencia": "Proporciona datos concretos, código o texto de referencia mediante etiquetas o delimitadores."
+        },
+        "indicador_salida": {
+            "peso": 20,
+            "palabras_clave": [
+                "en una tabla", "formato json", "formato csv", "formato markdown",
+                "en una lista", "lista numerada", "máximo", "mínimo", "oraciones",
+                "una oración", "una palabra", "minúsculas", "mayúsculas", "párrafo",
+                "párrafos", "solo el código", "bloque de código", "formato de salida:"
+            ],
+            "sugerencia": "Especifica el formato, la extensión o la estructura de la respuesta."
+        }
+    },
+    "tecnicas": {
+        "prioridad": ["chain-of-thought", "few-shot", "zero-shot"],
+        "chain-of-thought": {
+            "peso": 10,
+            "palabras_clave": [
+                "paso a paso", "explica tu razonamiento", "justifica cada paso",
+                "explica cada paso", "muestra los pasos", "detalla el procedimiento"
+            ]
+        },
+        "few-shot": {
+            "peso": 10,
+            "palabras_clave": [
+                "ejemplo:", "ejemplo 1:", "ejemplo 2:", "ejemplo 3:",
+                "entrada de ejemplo:"
+            ]
+        },
+        "zero-shot": {
+            "peso": 5
+        }
+    },
+    "uso_responsable": {
+        "peso": 5,
+        "palabras_clave": [
+            "contraseña", "contraseñas", "cédula", "cédulas", "número de tarjeta",
+            "tarjeta de crédito", "tarjeta débito", "correo personal", "clave bancaria",
+            "clave de acceso", "datos personales"
+        ],
+        "detectar_correo": true,
+        "longitud_minima_tarjeta": 13,
+        "longitud_maxima_tarjeta": 19,
+        "sugerencia": "Revisa y anonimiza los posibles datos sensibles antes de compartir el prompt."
+    },
+    "penalizaciones": {
+        "minimo_palabras": 8,
+        "puntaje_muy_corto": 10,
+        "sugerencia_muy_corto": "Agrega información suficiente para precisar la tarea.",
+        "puntaje_ambiguedad": 5,
+        "palabras_ambiguas": ["algo", "cosas", "etc", "cualquier cosa", "más o menos"],
+        "sugerencia_ambiguedad": "Reemplaza las expresiones ambiguas por instrucciones específicas."
+    },
+    "clasificaciones": {
+        "Deficiente": [0, 39],
+        "Regular": [40, 64],
+        "Bueno": [65, 84],
+        "Excelente": [85, 100]
+    }
+}
