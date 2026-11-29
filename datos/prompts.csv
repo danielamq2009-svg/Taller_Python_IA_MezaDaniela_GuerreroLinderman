@@ -1,0 +1,54 @@
+id;titulo;tema;texto
+1;Explicar programación;Programación;Explica cómo programar en Python
+2;Crear base de datos;Bases de datos;Haz una base de datos que funcione bien
+3;Conocer IA;Inteligencia artificial;Dime todo sobre la IA en Python.
+4;Diseño página;Desarrollo web;Diseña una página web
+5;Aprender diccionarios;Diccionarios en Python;Explica un poco sobre diccionarios de Python
+6;Introducción a variables;Variables y tipos de datos;Explica qué son las variables en Python y escribe 3 tipos de datos en una lista
+7;Uso de condicionales;Estructuras condicionales;Implementa un ejercicio básico en Python con if, else y elif y muestra el resultado en un bloque de código
+8;Crear funciones;Funciones en Python;"Explica cómo crear funciones en Python siguiendo los ejemplos proporcionados.
+
+Ejemplo 1:
+Sumar dos números → def sumar(a, b): return a + b
+
+Ejemplo 2:
+Multiplicar dos números → def multiplicar(a, b): return a * b
+
+Ahora describe cómo crear una función para restar."
+9;Manejo de listas;Listas en Python;Describe cómo funcionan las listas en Python para estudiantes principiantes
+10;Calcular promedios;Lógica de programación;Implementa un programa en Python para calcular el promedio de tres notas y detalla el procedimiento
+11;Fundamentos de Python;Variables y tipos de datos;Actúa como mentor de programación. Explica las variables y los tipos de datos en Python para estudiantes principiantes. Presenta las definiciones, ejemplos de código y un ejercicio resuelto en formato markdown
+12;Clasificación de errores;Depuración de código;"Para estudiantes de nivel básico, clasifica el error del siguiente fragmento de Python.
+
+Ejemplo 1:
+print('Hola' → SyntaxError
+
+Ejemplo 2:
+'5' + 3 → TypeError
+
+Código: print(nombre_usuario)"
+13;Sistema de notas;Condicionales y operadores;Estoy desarrollando un módulo académico en Python. Implementa una función que reciba una nota entre 0 y 100 y evalúe si el estudiante aprobó con 60 o más. Presenta la solución en un bloque de código
+14;Gestión de estudiantes;Listas y diccionarios;"Crea un programa en Python que almacene estudiantes y sus notas utilizando diccionarios y calcule el promedio general.
+
+Ejemplo 1:
+Entrada: [{'nombre': 'Ana', 'nota': 90}, {'nombre': 'Luis', 'nota': 70}]
+Salida: {""promedio"": 80}
+
+Ejemplo 2:
+Entrada: [{'nombre': 'Juan', 'nota': 50}, {'nombre': 'Laura', 'nota': 60}]
+Salida: {""promedio"": 55}
+
+Datos: [{'nombre': 'Sofía', 'nota': 85}, {'nombre': 'Diego', 'nota': 95}]
+
+Muestra el promedio general en formato JSON."
+15;Jerarquía de operaciones;Operaciones matemáticas en Python;Analiza paso a paso cómo Python evalúa la siguiente expresión matemática. Datos: 20 / 2 + 3 * 4. Muestra el resultado final en una lista numerada
+16;Optimización de algoritmos;Estructuras de datos y complejidad;Actúa como arquitecto de software senior para programadores de nivel intermedio. Optimiza la siguiente función en Python que busca duplicados en una lista para reducir su complejidad temporal. Código: def buscar_duplicados(lista): return [x for x in lista if lista.count(x) > 1]. Explica tu razonamiento paso a paso y entrega la solución refactorizada en un bloque de código
+17;Depuración de ciclo while;Ciclos y depuración;"Actúa como mentor de programación para estudiantes principiantes. Depura el siguiente fragmento en Python que intenta imprimir los números del 1 al 5 pero provoca un bucle infinito.
+
+Código:
+contador = 1
+while contador <= 5:
+    print(contador)
+
+Explica tu razonamiento paso a paso y presenta el código corregido en un bloque de código."
+18;Conteo de vocales;Cadenas de texto y bucles;Estoy aprendiendo los fundamentos de Python y necesito procesar texto. Implementa una función que cuente cuántas vocales tiene una palabra recibida por parámetro. Datos: palabra = 'computadora'. Detalla el procedimiento paso a paso y muestra el resultado en formato markdown
