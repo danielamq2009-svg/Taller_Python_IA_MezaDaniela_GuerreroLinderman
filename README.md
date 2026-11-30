@@ -65,7 +65,7 @@ Las penalizaciones buscan reducir la falta de especificidad y la ambigüedad de 
 
 Antes de iniciar la programación, se diseñaron los diagramas de flujo que representan el funcionamiento conceptual del motor de evaluación y del menú principal.
 
-- [Diagrama de flujo de evaluar_prompt()](diseno/diagrama_evaluador.pdf)
+- [Diagrama de flujo de evaluar_prompt()](diseno/diagrama_evaluarprompt().pdf)
 - [Diagrama de flujo de menuprincipal()](diseno/diagrama_menuprincipal.pdf)
 
 Estos diagramas sirven como guía para la posterior implementación del programa en Python.
