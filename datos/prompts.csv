@@ -52,3 +52,33 @@ while contador <= 5:
 
 Explica tu razonamiento paso a paso y presenta el código corregido en un bloque de código."
 18;Conteo de vocales;Cadenas de texto y bucles;Estoy aprendiendo los fundamentos de Python y necesito procesar texto. Implementa una función que cuente cuántas vocales tiene una palabra recibida por parámetro. Datos: palabra = 'computadora'. Detalla el procedimiento paso a paso y muestra el resultado en formato markdown
+19;Comprender estructuras de datos;Estructuras de datos;Explica por qué utilizar listas, diccionarios, tuplas y conjuntos en un programa de Python.
+20;Verificar detección de etiquetas;Detección de datos de entrada;"Actúa como tutor de Python para estudiantes de nivel básico. Evalúa si los siguientes textos contienen datos de entrada después de una etiqueta.
+
+Ejemplo 1:
+
+Entrada: Código: print(5)
+
+Salida: True
+
+Ejemplo 2:
+
+Entrada: Código:
+
+Salida: False
+
+Datos: ""Código: Responde en una tabla"".
+
+Clasifica el último caso y justifica la respuesta en un párrafo."
+21;Comprender ordenamiento burbuja;Algoritmos de ordenamiento;"Actúa como profesor de Python para principiantes. Explica paso a paso cómo funciona el algoritmo de ordenamiento burbuja de mayor a menor, aplicando un desempate por el identificador menor.
+
+Datos: ID 3 con 80 puntos, ID 1 con 80 puntos e ID 2 con 100 puntos.
+
+Presenta cada comparación y cada intercambio en una tabla."
+22;Mejorar explicación de estructuras de datos;Estructuras de datos;"Actúa como tutor de Python para estudiantes de nivel básico que están desarrollando un evaluador de calidad de prompts.
+
+Datos: el programa almacena los prompts en listas de diccionarios, utiliza conjuntos para evitar identificadores repetidos y tuplas para almacenar encabezados fijos.
+
+Explica paso a paso por qué se utiliza cada estructura, cuáles son sus características y qué problemas resuelve dentro del programa.
+
+Presenta la respuesta en una tabla con cuatro columnas: estructura, definición, aplicación y justificación."
