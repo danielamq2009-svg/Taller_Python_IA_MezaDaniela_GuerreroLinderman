@@ -1,0 +1,438 @@
+{
+    "resumen": {
+        "total_prompts": 22,
+        "promedio_puntaje": 60.45,
+        "mejor_prompt": {
+            "id": 16,
+            "puntaje": 100
+        },
+        "peor_prompt": {
+            "id": 3,
+            "puntaje": 0
+        },
+        "por_clasificacion": {
+            "Deficiente": 6,
+            "Regular": 5,
+            "Bueno": 5,
+            "Excelente": 6
+        },
+        "por_tecnica": {
+            "zero-shot": 11,
+            "few-shot": 4,
+            "chain-of-thought": 7
+        },
+        "alertas_uso_responsable": []
+    },
+    "ranking": [
+        {
+            "puntaje": 100,
+            "clasificacion": "Excelente",
+            "tecnica": "chain-of-thought",
+            "elementos": {
+                "instruccion": true,
+                "contexto": true,
+                "datos_entrada": true,
+                "indicador_salida": true
+            },
+            "sugerencias": [],
+            "alerta_uso_responsable": false,
+            "id": 16,
+            "titulo": "Optimización de algoritmos",
+            "posicion": 1
+        },
+        {
+            "puntaje": 100,
+            "clasificacion": "Excelente",
+            "tecnica": "chain-of-thought",
+            "elementos": {
+                "instruccion": true,
+                "contexto": true,
+                "datos_entrada": true,
+                "indicador_salida": true
+            },
+            "sugerencias": [],
+            "alerta_uso_responsable": false,
+            "id": 17,
+            "titulo": "Depuración de ciclo while",
+            "posicion": 2
+        },
+        {
+            "puntaje": 100,
+            "clasificacion": "Excelente",
+            "tecnica": "chain-of-thought",
+            "elementos": {
+                "instruccion": true,
+                "contexto": true,
+                "datos_entrada": true,
+                "indicador_salida": true
+            },
+            "sugerencias": [],
+            "alerta_uso_responsable": false,
+            "id": 18,
+            "titulo": "Conteo de vocales",
+            "posicion": 3
+        },
+        {
+            "puntaje": 100,
+            "clasificacion": "Excelente",
+            "tecnica": "few-shot",
+            "elementos": {
+                "instruccion": true,
+                "contexto": true,
+                "datos_entrada": true,
+                "indicador_salida": true
+            },
+            "sugerencias": [],
+            "alerta_uso_responsable": false,
+            "id": 20,
+            "titulo": "Verificar detección de etiquetas",
+            "posicion": 4
+        },
+        {
+            "puntaje": 100,
+            "clasificacion": "Excelente",
+            "tecnica": "chain-of-thought",
+            "elementos": {
+                "instruccion": true,
+                "contexto": true,
+                "datos_entrada": true,
+                "indicador_salida": true
+            },
+            "sugerencias": [],
+            "alerta_uso_responsable": false,
+            "id": 21,
+            "titulo": "Comprender ordenamiento burbuja",
+            "posicion": 5
+        },
+        {
+            "puntaje": 100,
+            "clasificacion": "Excelente",
+            "tecnica": "chain-of-thought",
+            "elementos": {
+                "instruccion": true,
+                "contexto": true,
+                "datos_entrada": true,
+                "indicador_salida": true
+            },
+            "sugerencias": [],
+            "alerta_uso_responsable": false,
+            "id": 22,
+            "titulo": "Mejorar explicación de estructuras de datos",
+            "posicion": 6
+        },
+        {
+            "puntaje": 80,
+            "clasificacion": "Bueno",
+            "tecnica": "few-shot",
+            "elementos": {
+                "instruccion": true,
+                "contexto": true,
+                "datos_entrada": true,
+                "indicador_salida": false
+            },
+            "sugerencias": [
+                "Especifica el formato, la extensión o la estructura de la respuesta."
+            ],
+            "alerta_uso_responsable": false,
+            "id": 12,
+            "titulo": "Clasificación de errores",
+            "posicion": 7
+        },
+        {
+            "puntaje": 80,
+            "clasificacion": "Bueno",
+            "tecnica": "few-shot",
+            "elementos": {
+                "instruccion": true,
+                "contexto": false,
+                "datos_entrada": true,
+                "indicador_salida": true
+            },
+            "sugerencias": [
+                "Agrega un rol, público objetivo, propósito o situación."
+            ],
+            "alerta_uso_responsable": false,
+            "id": 14,
+            "titulo": "Gestión de estudiantes",
+            "posicion": 8
+        },
+        {
+            "puntaje": 80,
+            "clasificacion": "Bueno",
+            "tecnica": "chain-of-thought",
+            "elementos": {
+                "instruccion": true,
+                "contexto": false,
+                "datos_entrada": true,
+                "indicador_salida": true
+            },
+            "sugerencias": [
+                "Agrega un rol, público objetivo, propósito o situación."
+            ],
+            "alerta_uso_responsable": false,
+            "id": 15,
+            "titulo": "Jerarquía de operaciones",
+            "posicion": 9
+        },
+        {
+            "puntaje": 75,
+            "clasificacion": "Bueno",
+            "tecnica": "zero-shot",
+            "elementos": {
+                "instruccion": true,
+                "contexto": true,
+                "datos_entrada": false,
+                "indicador_salida": true
+            },
+            "sugerencias": [
+                "Proporciona datos concretos, código o texto de referencia mediante etiquetas o delimitadores."
+            ],
+            "alerta_uso_responsable": false,
+            "id": 11,
+            "titulo": "Fundamentos de Python",
+            "posicion": 10
+        },
+        {
+            "puntaje": 75,
+            "clasificacion": "Bueno",
+            "tecnica": "zero-shot",
+            "elementos": {
+                "instruccion": true,
+                "contexto": true,
+                "datos_entrada": false,
+                "indicador_salida": true
+            },
+            "sugerencias": [
+                "Proporciona datos concretos, código o texto de referencia mediante etiquetas o delimitadores."
+            ],
+            "alerta_uso_responsable": false,
+            "id": 13,
+            "titulo": "Sistema de notas",
+            "posicion": 11
+        },
+        {
+            "puntaje": 55,
+            "clasificacion": "Regular",
+            "tecnica": "zero-shot",
+            "elementos": {
+                "instruccion": true,
+                "contexto": false,
+                "datos_entrada": false,
+                "indicador_salida": true
+            },
+            "sugerencias": [
+                "Agrega un rol, público objetivo, propósito o situación.",
+                "Proporciona datos concretos, código o texto de referencia mediante etiquetas o delimitadores."
+            ],
+            "alerta_uso_responsable": false,
+            "id": 6,
+            "titulo": "Introducción a variables",
+            "posicion": 12
+        },
+        {
+            "puntaje": 55,
+            "clasificacion": "Regular",
+            "tecnica": "zero-shot",
+            "elementos": {
+                "instruccion": true,
+                "contexto": false,
+                "datos_entrada": false,
+                "indicador_salida": true
+            },
+            "sugerencias": [
+                "Agrega un rol, público objetivo, propósito o situación.",
+                "Proporciona datos concretos, código o texto de referencia mediante etiquetas o delimitadores."
+            ],
+            "alerta_uso_responsable": false,
+            "id": 7,
+            "titulo": "Uso de condicionales",
+            "posicion": 13
+        },
+        {
+            "puntaje": 55,
+            "clasificacion": "Regular",
+            "tecnica": "zero-shot",
+            "elementos": {
+                "instruccion": true,
+                "contexto": true,
+                "datos_entrada": false,
+                "indicador_salida": false
+            },
+            "sugerencias": [
+                "Proporciona datos concretos, código o texto de referencia mediante etiquetas o delimitadores.",
+                "Especifica el formato, la extensión o la estructura de la respuesta."
+            ],
+            "alerta_uso_responsable": false,
+            "id": 9,
+            "titulo": "Manejo de listas",
+            "posicion": 14
+        },
+        {
+            "puntaje": 40,
+            "clasificacion": "Regular",
+            "tecnica": "few-shot",
+            "elementos": {
+                "instruccion": true,
+                "contexto": false,
+                "datos_entrada": false,
+                "indicador_salida": false
+            },
+            "sugerencias": [
+                "Agrega un rol, público objetivo, propósito o situación.",
+                "Proporciona datos concretos, código o texto de referencia mediante etiquetas o delimitadores.",
+                "Especifica el formato, la extensión o la estructura de la respuesta."
+            ],
+            "alerta_uso_responsable": false,
+            "id": 8,
+            "titulo": "Crear funciones",
+            "posicion": 15
+        },
+        {
+            "puntaje": 40,
+            "clasificacion": "Regular",
+            "tecnica": "chain-of-thought",
+            "elementos": {
+                "instruccion": true,
+                "contexto": false,
+                "datos_entrada": false,
+                "indicador_salida": false
+            },
+            "sugerencias": [
+                "Agrega un rol, público objetivo, propósito o situación.",
+                "Proporciona datos concretos, código o texto de referencia mediante etiquetas o delimitadores.",
+                "Especifica el formato, la extensión o la estructura de la respuesta."
+            ],
+            "alerta_uso_responsable": false,
+            "id": 10,
+            "titulo": "Calcular promedios",
+            "posicion": 16
+        },
+        {
+            "puntaje": 35,
+            "clasificacion": "Deficiente",
+            "tecnica": "zero-shot",
+            "elementos": {
+                "instruccion": true,
+                "contexto": false,
+                "datos_entrada": false,
+                "indicador_salida": false
+            },
+            "sugerencias": [
+                "Agrega un rol, público objetivo, propósito o situación.",
+                "Proporciona datos concretos, código o texto de referencia mediante etiquetas o delimitadores.",
+                "Especifica el formato, la extensión o la estructura de la respuesta."
+            ],
+            "alerta_uso_responsable": false,
+            "id": 19,
+            "titulo": "Comprender estructuras de datos",
+            "posicion": 17
+        },
+        {
+            "puntaje": 25,
+            "clasificacion": "Deficiente",
+            "tecnica": "zero-shot",
+            "elementos": {
+                "instruccion": true,
+                "contexto": false,
+                "datos_entrada": false,
+                "indicador_salida": false
+            },
+            "sugerencias": [
+                "Agrega un rol, público objetivo, propósito o situación.",
+                "Proporciona datos concretos, código o texto de referencia mediante etiquetas o delimitadores.",
+                "Especifica el formato, la extensión o la estructura de la respuesta.",
+                "Agrega información suficiente para precisar la tarea."
+            ],
+            "alerta_uso_responsable": false,
+            "id": 1,
+            "titulo": "Explicar programación",
+            "posicion": 18
+        },
+        {
+            "puntaje": 25,
+            "clasificacion": "Deficiente",
+            "tecnica": "zero-shot",
+            "elementos": {
+                "instruccion": true,
+                "contexto": false,
+                "datos_entrada": false,
+                "indicador_salida": false
+            },
+            "sugerencias": [
+                "Agrega un rol, público objetivo, propósito o situación.",
+                "Proporciona datos concretos, código o texto de referencia mediante etiquetas o delimitadores.",
+                "Especifica el formato, la extensión o la estructura de la respuesta.",
+                "Agrega información suficiente para precisar la tarea."
+            ],
+            "alerta_uso_responsable": false,
+            "id": 5,
+            "titulo": "Aprender diccionarios",
+            "posicion": 19
+        },
+        {
+            "puntaje": 10,
+            "clasificacion": "Deficiente",
+            "tecnica": "zero-shot",
+            "elementos": {
+                "instruccion": false,
+                "contexto": false,
+                "datos_entrada": false,
+                "indicador_salida": false
+            },
+            "sugerencias": [
+                "Incluye un verbo de acción que defina claramente la tarea.",
+                "Agrega un rol, público objetivo, propósito o situación.",
+                "Proporciona datos concretos, código o texto de referencia mediante etiquetas o delimitadores.",
+                "Especifica el formato, la extensión o la estructura de la respuesta."
+            ],
+            "alerta_uso_responsable": false,
+            "id": 2,
+            "titulo": "Crear base de datos",
+            "posicion": 20
+        },
+        {
+            "puntaje": 0,
+            "clasificacion": "Deficiente",
+            "tecnica": "zero-shot",
+            "elementos": {
+                "instruccion": false,
+                "contexto": false,
+                "datos_entrada": false,
+                "indicador_salida": false
+            },
+            "sugerencias": [
+                "Incluye un verbo de acción que defina claramente la tarea.",
+                "Agrega un rol, público objetivo, propósito o situación.",
+                "Proporciona datos concretos, código o texto de referencia mediante etiquetas o delimitadores.",
+                "Especifica el formato, la extensión o la estructura de la respuesta.",
+                "Agrega información suficiente para precisar la tarea."
+            ],
+            "alerta_uso_responsable": false,
+            "id": 3,
+            "titulo": "Conocer IA",
+            "posicion": 21
+        },
+        {
+            "puntaje": 0,
+            "clasificacion": "Deficiente",
+            "tecnica": "zero-shot",
+            "elementos": {
+                "instruccion": false,
+                "contexto": false,
+                "datos_entrada": false,
+                "indicador_salida": false
+            },
+            "sugerencias": [
+                "Incluye un verbo de acción que defina claramente la tarea.",
+                "Agrega un rol, público objetivo, propósito o situación.",
+                "Proporciona datos concretos, código o texto de referencia mediante etiquetas o delimitadores.",
+                "Especifica el formato, la extensión o la estructura de la respuesta.",
+                "Agrega información suficiente para precisar la tarea."
+            ],
+            "alerta_uso_responsable": false,
+            "id": 4,
+            "titulo": "Diseño página",
+            "posicion": 22
+        }
+    ]
+}

@@ -1,0 +1,9 @@
+Importar (inicio): 22 prompts
+Importar (inicio): 22 prompts
+Importar: 22 prompts
+Agregar: completada
+Evaluar: 23 prompts
+Eliminar: no realizada
+Eliminar: completada
+Evaluar: 22 prompts
+Exportar: completada
